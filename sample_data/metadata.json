@@ -1,0 +1,25 @@
+
+{
+  "schema_version": "0.1.0",
+  "data_kind": "synthetic",
+  "source_dates": ["2025-04-15"],
+  "crs": "EPSG:32647",
+  "geometry": "WKB Polygon",
+  "grid_size_m": 500,
+  "grid_origin": [0, 0],
+  "aggregation": {
+    "lst_celsius": "Illustrative synthetic value; no raster aggregation performed",
+    "ndvi": "Illustrative synthetic value; no raster aggregation performed",
+    "population": "Illustrative synthetic count; no population aggregation performed",
+    "centroid": "Calculated from each grid cell geometry and transformed to EPSG:4326"
+  },
+  "units": {
+    "lst_celsius": "degrees Celsius",
+    "ndvi": "unitless index",
+    "population": "persons",
+    "latitude": "degrees",
+    "longitude": "degrees",
+    "geometry": "meters in EPSG:32647"
+  },
+  "notes": "Three illustrative synthetic records for testing. Values and coordinates are not verified real-world Yangon observations. Unavailable fields are null."
+}

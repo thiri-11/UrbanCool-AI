@@ -1,0 +1,99 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UrbanCool AI Geospatial Features",
+  "description": "Geospatial feature data for urban heat risk analysis in Yangon.",
+  "version": "0.1.0",
+  "type": "object",
+  "required": [
+    "grid_id",
+    "date",
+    "geometry",
+    "latitude",
+    "longitude",
+    "lst_celsius",
+    "ndvi",
+    "ndbi",
+    "mndwi",
+    "population",
+    "air_temperature",
+    "humidity",
+    "park_distance_m",
+    "vegetation_fraction",
+    "building_density",
+    "vulnerability_index",
+    "valid_pixel_ratio",
+    "data_kind"
+  ],
+  "properties": {
+    "grid_id": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "geometry": {
+      "description": "Polygon geometry stored as binary WKB in GeoParquet, with GeoArrow WKB metadata and CRS EPSG:32647."
+    },
+    "latitude": {
+      "type": "number"
+    },
+    "longitude": {
+      "type": "number"
+    },
+    "lst_celsius": {
+      "type": "number"
+    },
+    "ndvi": {
+      "type": ["number", "null"]
+    },
+    "ndbi": {
+      "type": ["number", "null"]
+    },
+    "mndwi": {
+      "type": ["number", "null"]
+    },
+    "population": {
+      "type": "number",
+      "minimum": 0
+    },
+    "air_temperature": {
+      "type": ["number", "null"]
+    },
+    "humidity": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "park_distance_m": {
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "vegetation_fraction": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "building_density": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "vulnerability_index": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "valid_pixel_ratio": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "data_kind": {
+      "type": "string",
+      "enum": ["observed", "synthetic"]
+    }
+  },
+  "additionalProperties": false
+}
