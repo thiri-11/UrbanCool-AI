@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local synthetic geospatial test outputs
+data/processed/synthetic_yangon_test.tif
+data/processed/test_points.gpkg
+data/processed/test_polygons.gpkg
+data/processed/raster_aggregations/test_yangon_grid.parquet
+data/processed/raster_aggregations/yangon_grid_test.parquet
+data/processed/spatial_joins/
+data/processed/features/synthetic_yangon_features.parquet
+sample_data/integrated_features.parquet
+sample_data/synthetic_lst.tif
