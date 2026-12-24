@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+pydeck
+geopandas
+psycopg[binary]
+pyarrow
+numpy
+python-dotenv
+pytest
