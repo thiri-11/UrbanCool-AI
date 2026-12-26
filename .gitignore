@@ -221,3 +221,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ==========================================
+# UrbanCool-AI Project
+# ==========================================
+
+# Environment credentials
+.env
+.env.*
+!.env.example
+
+# Private credentials and licenses
+secrets/
+*.lic
+.databrickscfg
+
+# Local datasets and generated outputs
+/data/
+/models/
+/outputs/
+/artifacts/
+
+# Spark local runtime
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
