@@ -1,0 +1,35 @@
+{
+    "dataset": "integrated_observed_features_2026_12_17.parquet",
+    "data_kind": "observed",
+    "original_rows": 4977,
+    "rows_with_valid_target": 4207,
+    "rows_removed_missing_target": 770,
+    "duplicate_grid_date": 0,
+    "target": "lst_celsius",
+    "selected_features": [
+        "latitude",
+        "longitude",
+        "ndvi",
+        "ndbi",
+        "mndwi",
+        "population",
+        "park_distance_m",
+        "building_density"
+    ],
+    "excluded_all_missing_features": [],
+    "remaining_missing_values": {
+        "grid_id": 0,
+        "date": 0,
+        "data_kind": 0,
+        "lst_celsius": 0,
+        "latitude": 0,
+        "longitude": 0,
+        "ndvi": 0,
+        "ndbi": 0,
+        "mndwi": 0,
+        "population": 731,
+        "park_distance_m": 0,
+        "building_density": 0
+    },
+    "training_imputation": "Median imputation to be fitted on training data only"
+}
