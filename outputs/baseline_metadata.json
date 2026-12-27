@@ -1,0 +1,21 @@
+{
+    "model_version": "baseline_v1",
+    "model_type": "LinearRegression",
+    "target": "lst_celsius",
+    "features": [
+        "latitude",
+        "longitude",
+        "ndvi",
+        "ndbi",
+        "mndwi",
+        "population",
+        "park_distance_m",
+        "building_density"
+    ],
+    "training_rows": 3365,
+    "testing_rows": 842,
+    "test_size": 0.2,
+    "random_seed": 42,
+    "imputation": "Median fitted on training data",
+    "data_kind": "observed"
+}
