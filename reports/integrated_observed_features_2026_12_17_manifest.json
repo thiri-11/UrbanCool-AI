@@ -1,0 +1,117 @@
+{
+  "dataset_name": "integrated_observed_features_2026_12_17",
+  "source_file": "data\\processed\\features\\integrated_observed_features_2026_12_17.parquet",
+  "storage": {
+    "bucket": "urbancool-silver",
+    "object_key": "geospatial/features/integrated_observed_features_2026_12_17.parquet"
+  },
+  "rows": 4977,
+  "columns": [
+    "grid_id",
+    "date",
+    "geometry",
+    "latitude",
+    "longitude",
+    "lst_celsius",
+    "ndvi",
+    "ndbi",
+    "mndwi",
+    "population",
+    "air_temperature",
+    "humidity",
+    "park_distance_m",
+    "vegetation_fraction",
+    "building_density",
+    "vulnerability_index",
+    "valid_pixel_ratio",
+    "data_kind"
+  ],
+  "column_count": 18,
+  "crs": "EPSG:32647",
+  "geometry_types": {
+    "MultiPolygon": 4977
+  },
+  "invalid_geometries": 0,
+  "null_geometries": 0,
+  "date_values": [
+    "2026-12-17"
+  ],
+  "data_kind": [
+    "observed"
+  ],
+  "missing_values": {
+    "grid_id": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "date": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "geometry": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "latitude": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "longitude": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "lst_celsius": {
+      "count": 770,
+      "percentage": 15.47
+    },
+    "ndvi": {
+      "count": 770,
+      "percentage": 15.47
+    },
+    "ndbi": {
+      "count": 770,
+      "percentage": 15.47
+    },
+    "mndwi": {
+      "count": 770,
+      "percentage": 15.47
+    },
+    "population": {
+      "count": 1500,
+      "percentage": 30.14
+    },
+    "air_temperature": {
+      "count": 4977,
+      "percentage": 100.0
+    },
+    "humidity": {
+      "count": 4977,
+      "percentage": 100.0
+    },
+    "park_distance_m": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "vegetation_fraction": {
+      "count": 4977,
+      "percentage": 100.0
+    },
+    "building_density": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "vulnerability_index": {
+      "count": 4977,
+      "percentage": 100.0
+    },
+    "valid_pixel_ratio": {
+      "count": 4977,
+      "percentage": 100.0
+    },
+    "data_kind": {
+      "count": 0,
+      "percentage": 0.0
+    }
+  },
+  "file_size_bytes": 588145
+}
