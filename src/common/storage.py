@@ -62,3 +62,9 @@ def test_connection():
 
 if __name__ == "__main__":
     test_connection()
+
+def upload_file(local_path, bucket, object_key):
+    """Upload a local file to Neon S3-compatible object storage."""
+    client = get_storage_client()
+    client.upload_file(local_path, bucket, object_key)
+    print(f"Uploaded: {local_path} -> s3://{bucket}/{object_key}")
