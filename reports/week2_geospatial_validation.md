@@ -137,12 +137,13 @@ The mean and median are calculated across grid cells with valid population densi
 
 ## 6. Current Limitations and Notes
 
-- The 732 township-unassigned cells remain unassigned pending boundary review and team agreement.
-- Population values remain null for cells without valid WorldPop pixels.
-- Population density is prepared in a separate GeoParquet file and has not yet been added to the shared feature schema or integrated observed dataset.
-- Additional feature integration and Spark/Sedona comparison remain separate tasks.
-- No vulnerability index values were generated without an agreed and defensible methodology.
-
+- The 732 township-unassigned cells remain unresolved pending authoritative boundary review and team agreement.
+- Population values remain null for cells without valid WorldPop pixels. These cells should not be interpreted as confirmed zero-population areas.
+- Population density is available in a separate GeoParquet dataset and has not yet been incorporated into the shared feature schema or integrated observed dataset.
+- The integrated observed feature dataset has been generated with 4,977 grid records and passed structural and JSON Schema validation. However, several environmental features remain unavailable and are represented as null.
+- Real-data spatial join processing with Apache Sedona was executed and compared against the GeoPandas reference implementation.
+- No vulnerability index values were generated because an agreed and defensible methodology has not yet been established.
+- The valid-pixel-ratio source dataset remains available separately. Its feature has also been integrated into the observed dataset, with 4,959 defined values and 18 null values.
 ## 7. Conclusion
 
 The Landsat aggregation results were verified against the integrated observed dataset, and the common validity mask was checked against the source rasters.

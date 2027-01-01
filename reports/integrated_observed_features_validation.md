@@ -38,7 +38,7 @@
 | humidity | 4,977 | 100% |
 | vegetation_fraction | 4,977 | 100% |
 | vulnerability_index | 4,977 | 100% |
-| valid_pixel_ratio | 4,977 | 100% |
+| valid_pixel_ratio | 18 | 0.36% |
 
 ## Conclusion
 
@@ -47,6 +47,8 @@ and JSON Schema validation.
 
 All grid IDs are unique and present.
 All geometries are valid MultiPolygons.
+The valid_pixel_ratio feature contains 4,959 non-null values
+and 18 null values. All available ratios are within the valid range of 0 to 1.
 The dataset uses the expected CRS (EPSG:32647).
 
 Some feature values remain unavailable and are represented

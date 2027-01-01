@@ -79,9 +79,8 @@ The unresolved cells are retained in the grid output with null township assignme
 
 1. Confirm the suspected Botahtaung boundary anomaly with an authoritative source.
 2. Review the 732 unresolved cells before final township-level analysis.
-3. Integrate and validate real Landsat raster data supplied by Member 2.
-4. Integrate real WorldPop population and OpenStreetMap datasets.
-5. Validate raster aggregation and spatial feature engineering using observed data.
-6. Complete distributed processing validation with Apache Sedona and document performance evidence.
+3. Continue improving observed feature coverage, particularly missing Landsat, population, and other environmental feature values.
+4. Integrate additional validated features, including population density, when the shared feature schema and team requirements are agreed.
+5. Continue validating distributed geospatial processing and document performance evidence for Apache Sedona.
 
-**Status:** Grid generation, initial geometry validation, synthetic raster aggregation, and synthetic feature engineering and validation completed. Real-data integration and final distributed processing validation remain pending. Township boundary review remains provisional.
+**Status:** Grid generation, geometry validation, township assignment investigation, real Landsat raster aggregation, WorldPop population aggregation, population density preparation, and OSM feature engineering have been completed for the documented datasets. An integrated observed feature dataset containing 4,977 grid records was generated and passed structural and JSON Schema validation. Apache Sedona real-data spatial join results were compared with the GeoPandas reference implementation. The suspected Botahtaung township boundary anomaly remains provisional, and 732 grid cells retain unresolved township assignments.
