@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "dataset_name": "landsat_landcover_fractions_2026_12_17",
+  "source_file": "data\\processed\\raster_aggregations\\landsat_landcover_fractions_2026_12_17.parquet",
+  "storage_bucket": "urbancool-silver",
+  "storage_key": "geospatial/features/landsat_landcover_fractions_2026_12_17.parquet",
+  "row_count": 4977,
+  "columns": [
+    "grid_id",
+    "date",
+    "vegetation_fraction",
+    "built_up_candidate_fraction",
+    "water_fraction",
+    "valid_pixel_count"
+  ],
+  "missing_values": {
+    "grid_id": 0,
+    "date": 0,
+    "vegetation_fraction": 770,
+    "built_up_candidate_fraction": 770,
+    "water_fraction": 770,
+    "valid_pixel_count": 0
+  },
+  "file_size_bytes": 60226,
+  "sha256": "bf8b200ba1396d3fcd06352e2667bde3aa1f69e27afc0922d31966cfbd0a041d"
+}
