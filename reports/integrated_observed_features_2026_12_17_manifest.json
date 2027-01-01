@@ -23,8 +23,8 @@
     "vegetation_fraction",
     "building_density",
     "vulnerability_index",
-    "valid_pixel_ratio",
-    "data_kind"
+    "data_kind",
+    "valid_pixel_ratio"
   ],
   "column_count": 18,
   "crs": "EPSG:32647",
