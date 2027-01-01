@@ -236,3 +236,17 @@ data/processed/spatial_joins/
 data/processed/features/synthetic_yangon_features.parquet
 sample_data/integrated_features.parquet
 sample_data/synthetic_lst.tif
+
+# Local raw and processed datasets
+data/raw/
+data/processed/**/*.parquet
+
+# Local personal images
+data/boundaries/ipad.jpg
+data/boundaries/iphone.jpg
+
+# Temporary test logs
+sedona_test_log.txt
+
+# Local handover dataset
+handover/M3_to_M4/*.parquet
