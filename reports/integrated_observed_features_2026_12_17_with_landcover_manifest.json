@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.2",
+  "dataset_name": "integrated_observed_features_2026_12_17_with_landcover",
+  "source_file": "data\\processed\\features\\integrated_observed_features_2026_12_17_with_landcover.parquet",
+  "storage": {
+    "bucket": "urbancool-silver",
+    "object_key": "geospatial/features/integrated_observed_features_2026_12_17_with_landcover.parquet"
+  },
+  "rows": 4977,
+  "columns": [
+    "grid_id",
+    "date",
+    "geometry",
+    "latitude",
+    "longitude",
+    "lst_celsius",
+    "ndvi",
+    "ndbi",
+    "mndwi",
+    "population",
+    "air_temperature",
+    "humidity",
+    "park_distance_m",
+    "building_density",
+    "vulnerability_index",
+    "data_kind",
+    "valid_pixel_ratio",
+    "township_id",
+    "township_name",
+    "vegetation_fraction"
+  ],
+  "column_count": 20,
+  "crs": "{\"$schema\": \"https://proj.org/schemas/v0.7/projjson.schema.json\", \"type\": \"ProjectedCRS\", \"name\": \"WGS 84 / UTM zone 47N\", \"base_crs\": {\"type\": \"GeographicCRS\", \"name\": \"WGS 84\", \"datum_ensemble\": {\"name\": \"World Geodetic System 1984 ensemble\", \"members\": [{\"name\": \"World Geodetic System 1984 (Transit)\"}, {\"name\": \"World Geodetic System 1984 (G730)\"}, {\"name\": \"World Geodetic System 1984 (G873)\"}, {\"name\": \"World Geodetic System 1984 (G1150)\"}, {\"name\": \"World Geodetic System 1984 (G1674)\"}, {\"name\": \"World Geodetic System 1984 (G1762)\"}, {\"name\": \"World Geodetic System 1984 (G2139)\"}, {\"name\": \"World Geodetic System 1984 (G2296)\"}], \"ellipsoid\": {\"name\": \"WGS 84\", \"semi_major_axis\": 6378137, \"inverse_flattening\": 298.257223563}, \"accuracy\": \"2.0\", \"id\": {\"authority\": \"EPSG\", \"code\": 6326}}, \"coordinate_system\": {\"subtype\": \"ellipsoidal\", \"axis\": [{\"name\": \"Geodetic latitude\", \"abbreviation\": \"Lat\", \"direction\": \"north\", \"unit\": \"degree\"}, {\"name\": \"Geodetic longitude\", \"abbreviation\": \"Lon\", \"direction\": \"east\", \"unit\": \"degree\"}]}, \"id\": {\"authority\": \"EPSG\", \"code\": 4326}}, \"conversion\": {\"name\": \"UTM zone 47N\", \"method\": {\"name\": \"Transverse Mercator\", \"id\": {\"authority\": \"EPSG\", \"code\": 9807}}, \"parameters\": [{\"name\": \"Latitude of natural origin\", \"value\": 0, \"unit\": \"degree\", \"id\": {\"authority\": \"EPSG\", \"code\": 8801}}, {\"name\": \"Longitude of natural origin\", \"value\": 99, \"unit\": \"degree\", \"id\": {\"authority\": \"EPSG\", \"code\": 8802}}, {\"name\": \"Scale factor at natural origin\", \"value\": 0.9996, \"unit\": \"unity\", \"id\": {\"authority\": \"EPSG\", \"code\": 8805}}, {\"name\": \"False easting\", \"value\": 500000, \"unit\": \"metre\", \"id\": {\"authority\": \"EPSG\", \"code\": 8806}}, {\"name\": \"False northing\", \"value\": 0, \"unit\": \"metre\", \"id\": {\"authority\": \"EPSG\", \"code\": 8807}}]}, \"coordinate_system\": {\"subtype\": \"Cartesian\", \"axis\": [{\"name\": \"Easting\", \"abbreviation\": \"E\", \"direction\": \"east\", \"unit\": \"metre\"}, {\"name\": \"Northing\", \"abbreviation\": \"N\", \"direction\": \"north\", \"unit\": \"metre\"}]}, \"scope\": \"Navigation and medium accuracy spatial referencing.\", \"area\": \"Between 96\\u00b0E and 102\\u00b0E, northern hemisphere between equator and 84\\u00b0N, onshore and offshore. China. Indonesia. Laos. Malaysia - West Malaysia. Mongolia. Myanmar (Burma). Russian Federation. Thailand.\", \"bbox\": {\"south_latitude\": 0, \"west_longitude\": 96, \"north_latitude\": 84, \"east_longitude\": 102}, \"id\": {\"authority\": \"EPSG\", \"code\": 32647}}",
+  "geometry_types": {
+    "MultiPolygon": 4977
+  },
+  "invalid_geometries": 0,
+  "null_geometries": 0,
+  "date_values": [
+    "2026-12-17"
+  ],
+  "data_kind": [
+    "observed"
+  ],
+  "missing_values": {
+    "grid_id": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "date": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "geometry": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "latitude": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "longitude": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "lst_celsius": {
+      "count": 770,
+      "percentage": 15.47
+    },
+    "ndvi": {
+      "count": 770,
+      "percentage": 15.47
+    },
+    "ndbi": {
+      "count": 770,
+      "percentage": 15.47
+    },
+    "mndwi": {
+      "count": 770,
+      "percentage": 15.47
+    },
+    "population": {
+      "count": 1500,
+      "percentage": 30.14
+    },
+    "air_temperature": {
+      "count": 4977,
+      "percentage": 100.0
+    },
+    "humidity": {
+      "count": 4977,
+      "percentage": 100.0
+    },
+    "park_distance_m": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "building_density": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "vulnerability_index": {
+      "count": 4977,
+      "percentage": 100.0
+    },
+    "data_kind": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "valid_pixel_ratio": {
+      "count": 18,
+      "percentage": 0.36
+    },
+    "township_id": {
+      "count": 732,
+      "percentage": 14.71
+    },
+    "township_name": {
+      "count": 732,
+      "percentage": 14.71
+    },
+    "vegetation_fraction": {
+      "count": 770,
+      "percentage": 15.47
+    }
+  },
+  "file_size_bytes": 604046,
+  "checksum": {
+    "algorithm": "sha256",
+    "value": "d6c84edeeaed24964f3b6173e5b0689e5e3291910b969fdfda994a437802f96a"
+  },
+  "landcover_method": {
+    "vegetation_fraction": "NDVI > 0.2",
+    "threshold_status": "provisional; requires validation",
+    "coverage_note": "770 grid cells have no valid Landsat coverage",
+    "built_up_candidate_fraction_and_water_fraction": "available in separate land-cover fraction Parquet; not included in this integrated dataset"
+  }
+}
