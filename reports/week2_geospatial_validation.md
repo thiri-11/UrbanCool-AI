@@ -155,3 +155,42 @@ Township boundary gaps were investigated, and unresolved township assignments we
 
 M3 Week 2 geospatial validation and population density preparation: COMPLETED for the checks documented above.
 
+### Grid-Level Valid Pixel Ratio
+
+A separate valid-pixel-ratio dataset was generated from the Landsat validity mask (`valid_mask.tif`) for the 2026-12-17 observation.
+
+The ratio was calculated using:
+
+`valid_pixel_ratio = valid_pixel_count / total_pixel_count`
+
+Pixel inclusion follows the center-based rule (`all_touched=False`). Cells with zero denominator retain null ratios because the ratio is undefined.
+
+**Output dataset:**
+
+`data/processed/raster_aggregations/landsat_valid_pixel_ratio_2026_12_17.parquet`
+
+#### Final Validation Results
+
+| Check | Result |
+|---|---:|
+| Total grid cells | 4,977 |
+| Unique grid IDs | 4,977 |
+| Cells with defined ratios | 4,959 |
+| Cells with null ratios | 18 |
+| Invalid geometries | 0 |
+| Missing geometries | 0 |
+| Ratios outside 0–1 | 0 |
+| CRS | EPSG:32647 |
+
+#### Valid Pixel Ratio Statistics
+
+| Statistic | Result |
+|---|---:|
+| Minimum ratio | 0.0000 |
+| Maximum ratio | 1.0000 |
+| Mean ratio | 0.8228 (82.28%) |
+
+The mean ratio is calculated across the 4,959 grid cells with defined ratios.
+
+The 18 cells with zero denominator retain null ratios. No artificial zero ratios were assigned.
+
